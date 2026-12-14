@@ -1,0 +1,171 @@
+1
+00:00:00,112 --> 00:00:04,016
+For thousands of years, we found ways to preserve what we knew.
+
+2
+00:00:05,109 --> 00:00:05,804
+From stone,
+
+3
+00:00:06,046 --> 00:00:06,655
+to leaves.
+
+4
+00:00:08,310 --> 00:00:09,091
+From leaves,
+
+5
+00:00:09,247 --> 00:00:10,668
+to paper.
+
+6
+00:00:11,823 --> 00:00:13,471
+Then we learned how to reproduce knowledge.
+
+7
+00:00:15,102 --> 00:00:16,305
+Then writing became typing.
+
+8
+00:00:18,928 --> 00:00:19,904
+Then we stopped typing,
+
+9
+00:00:20,021 --> 00:00:20,888
+and started touching.
+
+10
+00:00:22,988 --> 00:00:23,503
+And now,
+
+11
+00:00:23,925 --> 00:00:24,463
+we talk.
+
+12
+00:00:24,471 --> 00:00:26,111
+🎤 “Explain my notes in simple words.”
+
+13
+00:00:27,438 --> 00:00:29,913
+Every generation changed the way we interact with knowledge.
+
+14
+00:00:31,107 --> 00:00:33,364
+So what happens when our notebooks can listen too?
+
+15
+00:00:34,699 --> 00:00:35,956
+Meet Notebook Companion.
+
+16
+00:00:37,431 --> 00:00:38,907
+Tap the mic once. Then just talk.
+
+17
+00:00:40,427 --> 00:00:43,948
+🎤 “Plants make their own food using sunlight, water and carbon dioxide.”
+
+18
+00:00:46,079 --> 00:00:49,428
+Your words become notes. In English, in your own language, or a mix of both.
+
+19
+00:00:50,504 --> 00:00:52,089
+Need more? Just ask it to write.
+
+20
+00:00:53,676 --> 00:00:56,846
+🎤 “Write a short summary of photosynthesis, with a heading and a diagram.”
+
+21
+00:00:59,868 --> 00:01:02,960
+A heading, a summary, even a diagram. Without typing a word.
+
+22
+00:01:04,597 --> 00:01:06,307
+Change anything, just by saying it.
+
+23
+00:01:07,964 --> 00:01:09,759
+🎤 “Change the heading to Food From Light.”
+
+24
+00:01:11,625 --> 00:01:12,999
+Changed your mind? Say undo.
+
+25
+00:01:15,060 --> 00:01:15,778
+🎤 “Undo that.”
+
+26
+00:01:19,145 --> 00:01:22,104
+Speak the way you really talk. Hindi and English, in the same sentence.
+
+27
+00:01:23,848 --> 00:01:27,901
+🎤 “Photosynthesis à¤®à¥‡à¤‚ plants sunlight à¤¸à¥‡ à¤…à¤ªà¤¨à¤¾ à¤–à¤¾à¤¨à¤¾ à¤¬à¤¨à¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚, à¤”à¤° oxygen release à¤•à¤°à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤”
+
+28
+00:01:31,579 --> 00:01:34,249
+Ask a question, and it answers from your own notes, out loud.
+
+29
+00:01:36,002 --> 00:01:37,798
+🎤 “Explain my notes in simple words.”
+
+30
+00:01:42,921 --> 00:01:45,255
+Like the answer? Say, add that to my notes.
+
+31
+00:01:47,613 --> 00:01:48,667
+🎤 “Add that to my notes.”
+
+32
+00:01:53,605 --> 00:01:55,698
+Time to revise? Just say, quiz me.
+
+33
+00:01:57,415 --> 00:01:58,547
+🎤 “Quiz me on this notebook.”
+
+34
+00:02:01,426 --> 00:02:02,995
+Want flashcards? Just ask.
+
+35
+00:02:04,549 --> 00:02:05,619
+🎤 “Make flashcards.”
+
+36
+00:02:10,101 --> 00:02:11,608
+And it tells you what your notes are still missing.
+
+37
+00:02:13,111 --> 00:02:14,102
+🎤 “What did I miss?”
+
+38
+00:02:17,890 --> 00:02:19,842
+In class? Say, record the lecture.
+
+39
+00:02:21,438 --> 00:02:22,453
+🎤 “Record the lecture.”
+
+40
+00:02:26,055 --> 00:02:36,103
+🎓 Good morning everyone. Today, the Calvin cycle. In the stroma, the enzyme RuBisCO fixes carbon dioxide, and the ATP and NADPH from the light reactions turn it into glucose.
+
+41
+00:02:37,509 --> 00:02:40,733
+It captions the lecture live, then turns it into organised notes.
+
+42
+00:02:41,023 --> 00:02:43,030
+No typing. No menus. Just your voice.
+
+43
+00:02:44,574 --> 00:02:46,276
+Notebook Companion. Think with your notes.
